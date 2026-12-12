@@ -42,6 +42,10 @@ It's built with Flutter, so one codebase runs on iPhone/iPad, Android, Windows, 
    ```
 4. Commit the generated `android/`, `ios/` etc. folders so you only do step 2 once.
 
+## Reading curriculum
+
+The Read Write Inc. chart from school (photo + typed table) is in [`docs/reading-curriculum.md`](docs/reading-curriculum.md).
+
 ## Adding content
 
 All questions live in `lib/data/curriculum.dart`. To add a question, add a
